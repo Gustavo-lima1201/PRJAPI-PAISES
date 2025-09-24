@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Buscar Países por Região</title>
+    <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🌍 Buscar Países por Região</h1>
+        <form action="PAGES/paises.php" method="get" class="form">
+            <label for="region">Escolha uma região:</label>
+            <select name="region" id="region" required>
+                <option value="">Selecione</option>
+                <option value="africa">África</option>
+                <option value="americas">Américas</option>
+                <option value="asia">Ásia</option>
+                <option value="europe">Europa</option>
+                <option value="oceania">Oceania</option>
+            </select>
+            <button type="submit">🔎 Buscar</button>
+        </form>
+    </div>
+</body>
+</html>

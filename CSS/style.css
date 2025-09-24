@@ -1,0 +1,164 @@
+/* ===== Reset Básico ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+    background: linear-gradient(135deg, #74ABE2, #5563DE);
+    color: #333;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 20px;
+}
+
+/* ===== Container Principal ===== */
+.container {
+    background: #fff;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+    max-width: 500px;
+    width: 100%;
+    text-align: center;
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+.container h1 {
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+/* ===== Formulário ===== */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+label {
+    font-weight: 600;
+    text-align: left;
+    margin-bottom: 5px;
+}
+
+select, input {
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+select:focus, input:focus {
+    border-color: #5563DE;
+    box-shadow: 0 0 6px rgba(85,99,222,0.4);
+}
+
+/* ===== Botão ===== */
+button {
+    padding: 12px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    background: #5563DE;
+    color: #fff;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background: #3f4fc1;
+    transform: scale(1.03);
+}
+
+/* ===== Resultados ===== */
+#region-buscada {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    max-width: 900px;
+}
+
+#region-buscada h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #fff;
+    font-size: 1.8rem;
+}
+
+/* ===== Card Grande por País ===== */
+#region-buscada > div {
+    background: #fff;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    display: flex;
+    gap: 20px; /* Espaço entre mini-cards */
+    flex-wrap: wrap;
+    justify-content: space-between;
+    animation: slideUp 0.6s ease;
+}
+
+/* ===== Mini-Cards dentro do Card Grande ===== */
+#region-buscada div > div {
+    background: #f0f4ff;
+    padding: 15px;
+    border-radius: 12px;
+    flex: 1 1 30%; /* Ocupa até 30% do card grande */
+    min-width: 150px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+/* Labels dos mini-cards */
+#region-buscada label {
+    font-weight: bold;
+    color: #333;
+    font-size: 0.95rem;
+}
+
+/* Inputs dos mini-cards */
+#region-buscada input {
+    background: #fff;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 8px;
+    font-size: 0.95rem;
+    color: #222;
+}
+
+/* ===== Animações ===== */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== Responsividade ===== */
+@media (max-width: 768px) {
+    #region-buscada > div {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #region-buscada div > div {
+        flex: 1 1 100%;
+    }
+}
