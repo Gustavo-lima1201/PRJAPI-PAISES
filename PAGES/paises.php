@@ -6,6 +6,7 @@ if (!$region) {
     $mensagem = 'Região inválida';
 } else {
     $url = "https://restcountries.com/v3.1/region/{$region}";
+    
 
     $configuracoes = [
         "http" => [
@@ -28,15 +29,8 @@ if (!$region) {
 }
 echo "<p>$mensagem</p>";
 ?>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="../CSS/style.css">
-    <title>Document</title>
-</head>
-<body>              
+
+      
    <!DOCTYPE html>
 <html lang="PT-BR">
 <head>
@@ -53,7 +47,7 @@ echo "<p>$mensagem</p>";
          <div class="card-grande">
     <div>
         <label>Nome:</label>
-        <input value="<?= $pais['name']['common'] ?? '' ?>" disabled>
+        <input value="<?= $pais['translations']['por']['common'] ?? '' ?>" disabled>
     </div>
     <div>
         <label>Capital:</label>
